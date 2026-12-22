@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="session" content="__NONCE__"><title>RepoTimeMachine · Git architecture explorer</title>
+<link href="/style.css" rel="stylesheet"><script src="/ui.js" defer></script></head><body>
+<header><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M9 7a4 4 0 1 1 0 8 4 4 0 1 1 0-8M9 15v10M9 25a4 4 0 1 1 0 8 4 4 0 1 1 0-8M27 4v10q0 8-18 8"/></svg><b>RepoTimeMachine</b><small>Git architecture explorer</small><span class="grow"></span>
+<button class="quiet" id="history" >History</button><button id="export" hidden>Export JSON</button></header>
+<div role="alert" id="error"></div><main><span class="tag">First-parent history</span><div class="line"><h1 class="grow">Architecture in motion</h1><button id="demo">Sample history</button></div>
+<details open><summary>Import repository</summary><div class="line"><div class="grow"><p>Run the snapshot helper inside your repository, then open its JSON output.</p><a download href="/snapshot.mjs">Download Git helper</a></div><label>Snapshot file<input type="file" id="open" accept=".json"></label></div></details><div id="output"></div></main>
+<footer>Mudassir Abbas &nbsp; / &nbsp; RepoTimeMachine &nbsp; · &nbsp; Up to 60 results saved on this device. Manage them in History.</footer>
+<dialog id="drawer"><div class="line"><h2 class="grow">Local history</h2><button id="close" class="quiet">Close</button></div><div id="jobs"></div></dialog></body></html>
